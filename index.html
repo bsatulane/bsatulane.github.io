@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>BSATU | Bangladeshi Students' Association at Tulane University</title>
+<meta name="description" content="The Bangladeshi Students' Association at Tulane University: Bangladeshi culture, student support and community in New Orleans.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BSATU | Bangladeshi Students' Association at Tulane University">
+<meta property="og:description" content="Bangladeshi culture, student support and community at Tulane University in New Orleans. Everyone is welcome.">
+<meta property="og:url" content="https://bsatu.github.io/">
+<meta property="og:image" content="https://bsatu.github.io/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="logo-small.png">
+<style>
+/* JULY FONT: put the file in the fonts folder and add url(fonts/July.ttf) after local("July") below. All Bangla text will use it. */
+@font-face{font-family:"July Bangla";src:local("July"),local("July Regular"),local("জুলাই");unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D}
+@font-face{font-family:"Anek Bangla";font-weight:500;font-display:swap;src:url(fonts/anek-bangla-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2013-2014,U+2018-201D,U+2022,U+2026}
+@font-face{font-family:"Anek Bangla";font-weight:500;font-display:swap;src:url(fonts/anek-bangla-bengali-500-normal.woff2) format("woff2");unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+20B9,U+25CC}
+@font-face{font-family:"Anek Bangla";font-weight:700;font-display:swap;src:url(fonts/anek-bangla-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2013-2014,U+2018-201D,U+2022,U+2026}
+@font-face{font-family:"Anek Bangla";font-weight:700;font-display:swap;src:url(fonts/anek-bangla-bengali-700-normal.woff2) format("woff2");unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+20B9,U+25CC}
+@font-face{font-family:"Anek Bangla";font-weight:800;font-display:swap;src:url(fonts/anek-bangla-latin-800-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2013-2014,U+2018-201D,U+2022,U+2026}
+@font-face{font-family:"Anek Bangla";font-weight:800;font-display:swap;src:url(fonts/anek-bangla-bengali-800-normal.woff2) format("woff2");unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+20B9,U+25CC}
+@font-face{font-family:"Hind Siliguri";font-weight:400;font-display:swap;src:url(fonts/hind-siliguri-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2013-2014,U+2018-201D,U+2022,U+2026}
+@font-face{font-family:"Hind Siliguri";font-weight:400;font-display:swap;src:url(fonts/hind-siliguri-bengali-400-normal.woff2) format("woff2");unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+20B9,U+25CC}
+@font-face{font-family:"Hind Siliguri";font-weight:500;font-display:swap;src:url(fonts/hind-siliguri-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2013-2014,U+2018-201D,U+2022,U+2026}
+@font-face{font-family:"Hind Siliguri";font-weight:500;font-display:swap;src:url(fonts/hind-siliguri-bengali-500-normal.woff2) format("woff2");unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+20B9,U+25CC}
+@font-face{font-family:"Hind Siliguri";font-weight:600;font-display:swap;src:url(fonts/hind-siliguri-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2013-2014,U+2018-201D,U+2022,U+2026}
+@font-face{font-family:"Hind Siliguri";font-weight:600;font-display:swap;src:url(fonts/hind-siliguri-bengali-600-normal.woff2) format("woff2");unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+20B9,U+25CC}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#08211b);--ink:light-dark(#0b2a22,#eaf5f0);--soft:light-dark(#47615a,#a9c4bb);--sky:light-dark(#dcefe3,#0f372b);--green:light-dark(#006747,#053c2c);--link:light-dark(#006747,#93dcb8);--red:#b3121d;--stitch:light-dark(#b3121d,#ec7d88);--water:light-dark(#006747,#93dcb8);--yellow:#f3b72e;--side:clamp(20px,5vw,96px);--max:max(1720px,84vw)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:clamp(17px,.55vw + 10px,32px)/1.6 "July Bangla","Hind Siliguri",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"July Bangla","Anek Bangla","Hind Siliguri",sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,6vw,64px);font-weight:800}h2{font-size:clamp(28px,3.6vw,max(40px,2.1vw));font-weight:700}h3{font-size:max(22px,1.15vw);font-weight:700}
+h1:focus{outline:none}p{margin:0 0 1em;max-width:66ch}a{color:var(--link)}ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.w{width:min(var(--max),100% - 2*var(--side));margin-inline:auto}.band{padding-block:clamp(44px,6vw,80px)}
+.two{display:grid;grid-template-columns:minmax(min-content,1fr) minmax(0,3fr);gap:20px clamp(40px,5vw,80px)}.two p{max-width:none}@media(min-width:1100px){.ben{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;align-content:start}.cols{columns:2;column-gap:clamp(32px,4vw,72px)}.cols p{break-inside:avoid}}
+.sky{background:var(--sky)}.green{background:var(--green);color:#fff}.green a{color:#fff}
+.stitch{height:1px;border:0;margin:0;background:color-mix(in srgb,var(--ink) 22%,transparent)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:8px 22px;border-radius:6px;background:light-dark(#006747,#f3ead8);color:light-dark(#fff,#063a2b)!important;font-weight:700;border:0;box-shadow:0 2px 0 light-dark(#003f2b,#b9a981),0 8px 18px #0003;transition:transform .15s,box-shadow .15s;text-decoration:none}.btn:hover{transform:translateY(-2px);box-shadow:0 4px 0 light-dark(#003f2b,#b9a981),0 12px 22px #0004}.btn:active{transform:translateY(1px);box-shadow:0 1px 0 light-dark(#003f2b,#b9a981)}.city .btn{min-height:56px;padding-inline:30px;font-size:1.08em;gap:12px}.city .btn::after{content:"";width:9px;height:9px;border:solid currentColor;border-width:2.5px 2.5px 0 0;transform:rotate(45deg)}.green .btn:not(.alt),.hero .btn:not(.alt){background:#f3ead8;color:#063a2b!important}
+.btn.alt{background:none;color:var(--ink)!important;box-shadow:inset 0 0 0 2px var(--ink)}.green .alt{color:#fff!important;box-shadow:inset 0 0 0 2px #fff}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+@media(min-width:761px){.two>p,.two>div:last-child p,.mv p,.cat p{text-align:justify;hyphens:auto}}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--bg);position:sticky;top:0;z-index:5}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:76px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;font:800 27px/1 "July Bangla","Anek Bangla",sans-serif}
+.logo{flex:none;width:60px;height:60px}
+nav{display:flex;gap:2px 34px}nav a{color:var(--ink);text-decoration:none;font-weight:500;font-size:17px;padding:10px 0;border-bottom:3px solid transparent;white-space:nowrap}
+nav a:hover{border-color:var(--water)}nav a[aria-current]{border-color:var(--red)}
+#menu{display:none;min-height:44px;padding:0 18px;font:600 16px "Hind Siliguri",sans-serif;color:var(--ink);background:none;border:2px solid var(--ink);border-radius:6px;cursor:pointer}
+@media(max-width:720px){#menu{display:block}nav{display:none;position:absolute;inset:100% 0 auto;background:var(--bg);padding:8px 20px 20px;grid-template-columns:minmax(0,1fr);box-shadow:0 14px 20px #0003}nav.open{display:grid}nav a{white-space:normal;justify-self:start}}
+html{scroll-behavior:smooth}main>section{scroll-margin-top:76px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<header><div class="w">
+<a class="brand" href="#home"><img class="logo" src="logo-small.png" alt="" width="60" height="60">BSATU</a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="#home">Home</a><a href="#about">About</a><a href="#events">Events</a><a href="#join">Join</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+
+<!-- ============ HOME ============ -->
+<section id="home">
+<style>
+.hero{position:relative;display:flex;align-items:center;min-height:max(520px,min(100svh - 76px,50vw));background:#041812;color:#fff;overflow:hidden;isolation:isolate}
+.scene{position:absolute;inset:0;z-index:-2;overflow:hidden}.scene img,.scene canvas{position:absolute;display:block;max-width:none}.scene img{inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%}.scene canvas{inset:0;width:100%;height:100%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,#041812d9 0,#04181299 34%,transparent 58%)}
+.hero .w{padding-block:48px}.hero h1{white-space:pre-line;font-size:clamp(44px,6.6vw,max(92px,4.8vw))}.hero p{max-width:34ch;font-size:clamp(18px,1.6vw,max(22px,1.15vw));line-height:1.5;margin:16px 0 26px}
+.hero .alt{color:#fff!important;box-shadow:inset 0 0 0 2px #fff}
+.hero p.foot{position:absolute;right:20px;bottom:12px;margin:0;max-width:none;font:italic 400 14px/1.5 "July Bangla","Hind Siliguri",sans-serif;color:#f3ead8;text-shadow:0 1px 4px #000}@media(max-width:760px){.hero p.foot{left:20px;font-size:13px}}
+.typing::after{content:"";display:inline-block;width:.07em;height:.82em;margin-left:.08em;vertical-align:-.06em;background:currentColor;animation:caret 1s steps(1) infinite}@keyframes caret{50%{opacity:0}}
+.city{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);background:var(--sky)}.art{position:relative;height:100%;min-height:38.9vw;overflow:hidden;background:#0b3a38}.art img,.art canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.city .bn{font-size:22px;margin:4px 0 14px;color:var(--link)}.city>div:last-child{padding:clamp(32px,5vw,72px);align-self:center}.city p{margin:14px 0 22px}
+@media(max-width:1000px){.city{grid-template-columns:minmax(0,1fr)}.art{height:auto;min-height:0;aspect-ratio:8/5}}
+@media(max-width:760px){.hero{display:block;min-height:0}.scene{position:relative;height:min(108vw,560px);-webkit-mask-image:linear-gradient(transparent,#000 20%);mask-image:linear-gradient(transparent,#000 20%)}.hero::after{content:none}.hero .w{padding-block:36px 0}.hero .btn{padding-inline:14px}.hero .row{gap:10px}}
+.next{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px}.next p{margin:6px 0 0;font-size:20px}
+</style>
+<div class="hero"><div class="w">
+<h1 tabindex="-1" id="hello" aria-label="Welcome to BSATU"><span aria-hidden="true">Welcome
+to BSATU</span></h1>
+<p>The Bangladeshi Students' Association at Tulane University. Whether you're from Bangladesh or curious about our culture, you're welcome here.</p>
+<div class="row"><a class="btn" href="#join">Become a member</a><a class="btn alt" href="#events">See events</a></div></div><div class="scene" id="scene"><img id="tiger" src="tiger.webp" alt="A Bengal tiger looking out from the mangrove leaves of the Sundarbans at dusk, with fireflies"><canvas id="gl" aria-hidden="true"></canvas><canvas id="fly" aria-hidden="true"></canvas></div><p class="foot" lang="bn">২০১৮ সালে সুন্দরবনে বাঘ ছিল ১১৪টি। সর্বশেষ জরিপে বেড়ে হয়েছে ১২৫টি।</p></div>
+
+<div class="band w two"><h2>Where Bangladesh meets Tulane</h2><div class="cols">
+<p>The Bangladeshi Students' Association at Tulane University (BSATU) is a place where students and the community come together to celebrate Bangladeshi culture, share traditions, and build a strong sense of community. We want everyone to feel at home, make new friends, and enjoy their time at Tulane.</p>
+<p>From cultural celebrations, traditional food, and art to casual get-togethers and campus collaborations, we love sharing our heritage and connecting with people from different backgrounds.</p></div></div>
+<!-- To show a hidden part, delete the word soon from its class -->
+<div class="band w two soon"><h2>Announcements</h2><div><p>Nothing to announce yet. New posts will appear here.</p></div></div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about">
+<style>
+.jump{display:flex;flex-wrap:wrap;gap:4px 26px;margin-top:18px}.jump a{color:#fff;padding:9px 0;font-weight:600}section [id]{scroll-margin-top:84px}
+.big{font-size:clamp(40px,6vw,max(68px,3.5vw));font-weight:800}.bn{font-family:"July Bangla","Anek Bangla","Hind Siliguri",sans-serif;font-weight:500}
+
+.title{background:#053c2c;color:#fff}.title .w{padding-block:clamp(48px,6vw,80px)}.title p{margin:10px 0 0;font-size:19px;max-width:60ch}.title .bn{font-size:26px;margin:6px 0 0;color:#e9d9b4;line-height:1.3}
+.woven{background:linear-gradient(90deg,#053c2c 40%,#053c2c00 64%),url(jamdani.jpg) right 50%/max(62%,560px) auto no-repeat #053c2c}.title p.note{font:italic 400 14px/1.5 "July Bangla","Hind Siliguri",sans-serif;color:#f3ead8;margin-top:22px}
+@media(max-width:760px){.woven{background:linear-gradient(#053c2ce0,#053c2cb8),url(jamdani.jpg) 60% 50%/cover #053c2c}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.soon{display:none!important}.up:has(>.soon){grid-template-columns:minmax(0,1fr)}.ph li:has(>.soon){border-top:2px solid var(--link)}
+@media(min-width:2200px){nav{gap:2px 2.2vw}nav a{font-size:.95vw}header .w{min-height:4.6vw}.logo{width:3.6vw;height:3.6vw}.brand{font-size:1.7vw}.btn{font-size:1em;min-height:2.6em;padding:.45em 1.3em}.hero p.foot,.title p.note{font-size:.72vw}.title .bn{font-size:1.4vw}.title p{font-size:1em}.con a{font-size:1em}.pic{width:5.4vw;height:5.4vw;font-size:1.7vw}.lead .pic{width:13vw;height:13vw;font-size:4vw}.lead h3{font-size:1.7vw}main>section,section [id]{scroll-margin-top:4.6vw}.names li{font-size:1em}summary{font-size:1.25vw}}
+@media(max-width:350px){.hero .btn{padding-inline:10px;font-size:16px}}
+@media(min-width:761px) and (max-height:560px){.hero{min-height:max(330px,100svh - 76px)}.hero .w{padding-block:22px}.hero h1{font-size:clamp(34px,5vw,52px)}.hero p{font-size:16px;margin:8px 0 14px}header .w{min-height:60px}.logo{width:46px;height:46px}}
+details{border-block:1px solid color-mix(in srgb,var(--ink) 25%,transparent);margin-top:-1px}summary{font:700 24px/1.2 "July Bangla","Anek Bangla",sans-serif;padding:20px 0;cursor:pointer}details h3{margin-top:18px}details[open]{padding-bottom:26px}.term{color:var(--soft);margin:0 0 6px}
+.time{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:32px}.time li{padding-top:22px;position:relative}.time li::before{content:"";position:absolute;inset:0 -28px auto 0;height:1px;background:color-mix(in srgb,var(--ink) 25%,transparent)}.time li:last-child::before{right:0}.time li::after{content:"";position:absolute;left:0;top:-6px;width:13px;height:13px;border-radius:50%;background:var(--link)}
+.time p{margin:8px 0 0}
+.mv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.mv>div{padding:clamp(36px,5vw,72px) max(var(--side),calc((100vw - var(--max))/2))}.mv>div:first-child{padding-right:48px}.mv>div:last-child{padding-left:48px}.mv p{margin:14px 0 0;max-width:none}.mv .r{background:var(--sky)}
+.obj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:28px clamp(22px,2.4vw,44px)}.obj .i{padding-top:16px;border-top:2px solid var(--link)}.obj h3{margin-bottom:8px}.obj p{margin:0}
+@media(max-width:760px){.time,.mv{grid-template-columns:minmax(0,1fr)}.mv>div,.mv>div:first-child,.mv>div:last-child{padding-inline:20px}.time li::before{right:0}}
+</style>
+<div class="title woven"><div class="w"><h2 class="big">About BSATU</h2><p class="bn" lang="bn">আমাদের কথা</p>
+<p class="note" lang="bn">শীতলক্ষ্যার পাড়ে আজও হাতে বোনা হয় জামদানি।</p></div></div>
+<div class="sky band"><div class="w"><h2 id="story">Our journey</h2><ol class="time" style="list-style:none;padding:0;margin-bottom:28px"><li><h3>April 2024</h3><p>BSATU begins with the vision of a strong and welcoming community for Bangladeshi students at Tulane. We start with our constitution, membership criteria, and the university registration process.</p></li><li><h3>Summer 2026</h3><p>Extensive work on registration continues throughout the summer.</p></li><li><h3>Fall 2026</h3><p>BSATU successfully completes its Registered Student Organization (RSO) registration at Tulane.</p></li></ol><p style="margin:0;max-width:none">These foundational efforts were guided and overseen by the BSATU Provisional Committee 2026.</p></div></div>
+<div class="mv"><div class="green"><h2>Our mission</h2><p>Our mission is to foster a strong and supportive Bangladeshi community at Tulane through student support, cultural engagement, and meaningful collaboration. We aim to preserve and promote Bangladesh's rich heritage while encouraging cross-cultural understanding and celebrating the diversity of the Tulane community.</p></div><div class="r"><h2>Our vision</h2><p>We envision BSATU as a vibrant and welcoming platform that brings people together, empowers students, promotes cultural exchange, and strengthens the representation of Bangladesh within Tulane's diverse international community.</p></div></div>
+<div class="band w"><h2>Our objectives</h2><p style="margin:14px 0 26px;max-width:none">Established to bring Bangladeshi students together, BSATU seeks to strengthen community bonds and create opportunities for cultural, academic, and social engagement.</p>
+<div class="obj" role="list"><div class="i" role="listitem"><h3>Cultural promotion</h3><p>Organizing events featuring traditional food, literature, art, and celebrations of Bangladeshi festivals.</p></div><div class="i" role="listitem"><h3>Student support</h3><p>Helping incoming students navigate campus resources, adjust to academic life, and settle into the New Orleans community through mentorship and peer guidance.</p></div><div class="i" role="listitem"><h3>Community building</h3><p>Hosting social gatherings, mixers, and potlucks to foster friendship and a sense of belonging.</p></div><div class="i" role="listitem"><h3>Campus engagement</h3><p>Collaborating with other student organizations to encourage cross-cultural dialogue and represent Bangladeshi perspectives.</p></div><div class="i" role="listitem"><h3>Networking and development</h3><p>Creating opportunities for students, alumni, faculty, and the wider community to connect and grow together.</p></div></div></div>
+<style>
+.team{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 24px;margin-top:32px}.team li{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px}
+.pic{width:104px;height:104px;border-radius:50%;background:var(--sky);display:grid;place-items:center;font:700 32px/1 "July Bangla","Anek Bangla",sans-serif;margin-bottom:10px}
+.team .lead{grid-column:span 2;grid-row:span 2;justify-content:center}.lead .pic{width:min(264px,70vw);height:min(264px,70vw);font-size:80px;background:#006747;color:#fff;}.lead h3{font-size:34px}.pic{transition:background .25s,color .25s,transform .25s}.team li:hover .pic{background:#006747;color:#fff;transform:scale(1.06)}.team .lead:hover .pic{background:#0b7f5a}.team p{margin:0;color:var(--soft)}
+.past li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:0 28px;padding:12px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 25%,transparent)}.past b{font-weight:600}
+@media(max-width:900px){.team{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.past li{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<div class="band w" id="committee"><h2>Executive committee</h2><p style="margin:8px 0 0">January to December 2027</p><ul class="team" id="team"></ul></div>
+<div class="w"><details><summary>Past committees</summary><p class="term">Provisional Committee, September to December 2026</p><ul class="past"><li><span>President</span><b>Tasniya Nahiyan Zulfiquar</b></li><li><span>Vice-President</span><b>Shakil Shahriar Efty</b></li><li><span>Treasurer</span><b>Md Ahsan Habib</b></li><li><span>General Secretary</span><b>Md Ashraful Bari</b></li><li><span>Outreach Coordinators</span><b>Md Kawcher Alam<br>Omar Faruque</b></li></ul></details></div>
+<style>
+.names{columns:3 145px;column-gap:clamp(16px,3vw,40px);margin-top:24px}.names li{break-inside:avoid;padding:9px 0;font-size:18px;font-weight:500;border-bottom:1px solid color-mix(in srgb,var(--ink) 18%,transparent)}
+</style>
+
+<div class="w" id="members" style="padding-bottom:clamp(44px,6vw,80px)"><details><summary>Registered members</summary><h3>Voting members</h3><ul class="names" id="voting"></ul><h3>Associate members</h3><ul class="names" id="associate"></ul></details></div>
+<div class="sky soon"><div class="band w two" id="constitution"><h2>Constitution</h2><p>The BSATU constitution will be available here soon.</p></div></div>
+</section>
+
+
+
+<!-- ============ EVENTS ============ -->
+<section id="events">
+<style>
+.up{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:center}.up h3{font-size:clamp(32px,4.6vw,54px);line-height:1.05;margin:14px 0}.up p{font-size:20px}.slot{aspect-ratio:4/3;display:grid;place-items:center;background:var(--bg);color:var(--soft);border:1px solid color-mix(in srgb,var(--ink) 22%,transparent)}
+.ev .i{display:grid;grid-template-columns:190px minmax(0,1fr);gap:4px 28px;padding:22px 0;align-items:baseline}.ev time{color:var(--soft);font-weight:500}.ev h3{font-size:24px}
+@media(max-width:760px){.up,.ev .i{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="title"><div class="w"><h2 class="big">Events</h2><p class="bn" lang="bn">আয়োজন</p><p>Festivals, food, football and time together.</p></div></div>
+<div class="sky band"><div class="w up"><div><h2 style="font-size:22px">Upcoming event</h2><h3 id="nextevent" aria-label="Pitha Utsob &amp; New Students Orientation"><span aria-hidden="true">Pitha Utsob &amp; New Students Orientation</span></h3><p>February 2027</p></div>
+<div class="slot soon">Photo coming soon</div></div></div>
+<style>
+.ph{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.4vw,40px);margin-top:26px}.ph div{aspect-ratio:3/2;display:grid;place-items:center;color:var(--soft);background:var(--sky)}.ph time{display:block;margin:14px 0 4px;color:var(--soft);font-weight:500}
+@media(max-width:760px){.ph{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="band w" id="photos"><h2>Past events</h2><ul class="ph"><li><div class="soon">Photo coming soon</div><time datetime="2026-11-26">November 26, 2026</time><h3>Meet &amp; Greet</h3></li><li><div class="soon">Photo coming soon</div><time datetime="2026-11-21">November 21, 2026</time><h3>Friendly Soccer Match</h3></li><li><div class="soon">Photo coming soon</div><time datetime="2026-11-14">November 14, 2026</time><h3>Tulane International Student Wellness Day Soccer Tournament</h3></li></ul></div>
+</section>
+
+<!-- ============ MEMBERSHIP ============ -->
+<section id="join">
+<style>
+.cat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;margin-top:28px}.cat h3{font-size:28px;margin:18px 0 10px}.cat p{max-width:none}.cat p:last-child{margin:0}
+.ben li{padding:12px 0 12px 34px;position:relative;font-size:1em}.ben li::before{content:"";position:absolute;left:0;top:19px;width:8px;height:8px;margin-top:3px;border-radius:50%;background:var(--link)}
+@media(max-width:760px){.cat{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="title"><div class="w"><h2 class="big">Join us</h2><p class="bn" lang="bn">আমাদের সঙ্গে যোগ দিন</p><p>Open to all enrolled Tulane students, regardless of background, in accordance with the university's non-discrimination policy.</p></div></div>
+<div class="band w"><h2>Membership</h2><div class="cat"><div><hr class="stitch"><h3>Voting members</h3><p><b>Who:</b> all currently enrolled Tulane students.</p><p>Voting members can participate in organizational elections, hold executive positions, vote on organizational matters, and take part in the association's leadership and activities.</p></div><div><hr class="stitch"><h3>Associate members</h3><p><b>Who:</b> faculty, staff, alumni, postdoctoral researchers, students' family members, and others interested in supporting BSATU's mission.</p><p>Associate members can participate in all BSATU events and activities but cannot vote or hold office.</p></div></div></div>
+<div class="sky band"><div class="w two"><h2>Registration and fees</h2><div><h3>No mandatory fee</h3><p style="margin-top:6px">The Executive Committee may request voluntary contributions when necessary.</p><h3>Registration twice a year</h3><p style="margin:6px 0 0">Typically in Fall (August to September) and Spring (January to February).</p></div></div></div>
+<div class="band w two"><h2>As a member, you can</h2><ul class="ben"><li>Connect with fellow Tulane students and the broader Bangladeshi community.</li><li>Participate in cultural celebrations, festivals, and community gatherings.</li><li>Get involved in student activities, initiatives, and community outreach.</li><li>Contribute to the association's development and activities.</li></ul></div>
+
+<div class="city" id="newstudents"><div class="art" id="city"><img src="neworleans.webp" alt="Oil painting of New Orleans at dusk: the Crescent City Connection bridge, the Caesars Superdome, ships on the Mississippi, white pelicans and a St. Charles streetcar"><canvas aria-hidden="true"></canvas><canvas aria-hidden="true"></canvas></div><div><h2 class="typed">Coming to New Orleans?</h2><p class="bn" lang="bn">নিউ অরলিন্সে আসছেন?</p><p>We help incoming Bangladeshi students settle into Tulane, navigate campus life, and adjust to living in New Orleans.</p><p>A full guide for new students is on the way. Until then, send us your questions.</p><a class="btn" href="#contact">Ask a question</a></div></div>
+</section>
+
+
+
+<!-- ============ CONTACT ============ -->
+<section id="contact">
+<style>
+.con{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px clamp(20px,3vw,48px)}.con .i{display:grid;gap:4px;padding-top:16px;border-top:2px solid var(--link)}.con span{color:var(--soft)}.con a{font-size:18px;font-weight:600;overflow-wrap:anywhere;display:inline-flex;align-items:center;min-height:44px;justify-self:start}
+@media(max-width:680px){.con{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="title"><div class="w"><h2 class="big">Contact us</h2><p class="bn" lang="bn">যোগাযোগ</p><p>Questions, ideas, or want to join? Write to us.</p></div></div>
+<div class="band w"><div class="con" role="list"><div class="i" role="listitem"><span>Email</span><a href="mailto:bsa.tulane@gmail.com">bsa.tulane@gmail.com</a></div><div class="i" role="listitem"><span>Facebook</span><a href="https://www.facebook.com/bsa.tulane/">bsa.tulane</a></div><div class="i" role="listitem"><span>Instagram</span><a href="https://www.instagram.com/bsa_tulane/">@bsa_tulane</a></div></div></div>
+</section>
+</main>
+
+<style>
+footer{background:#06291f;color:#fff}footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px 48px;padding-block:44px}footer a{color:#fff;display:inline-block;padding:8px 0}footer p{margin:6px 0 0}
+</style>
+<footer><div class="w"><div><h3 style="font-size:30px">BSATU</h3><p>Bangladeshi Students' Association at Tulane University</p><p class="bn" lang="bn">দেশ থেকে দূরে, তবু একসাথে</p></div></div></footer>
+
+<script>
+{
+/* ---- EDIT THESE LISTS TO UPDATE NAMES ---- */
+const voting=["Alvira Ajadee","Anamika Das","Anindita Barua","Asif Mohammed Saad","Chowdhury Arafat Hossain","Ema Akter","Ezazul Khan","Fariha Faruk","Golam Murad","Mahi Ahmad","Md Ahsan Habib","Md. Akib Al-Zubayer","Md Ariful Islam","Md Ashraful Bari","Md Asif Hasan","Md Biplob Hosen","Md Kawcher Alam","Moslem Uddin","Most Ayesha Siddika","Nazmul Kader Chowdhury","Nazmun Nahar Khanom","Nusrat Jahan Urmy","Omar Faruque","Ramisa Anjum Tithi","Rubaiyat Bin Islam","S Mahmudul Hasan","Sabkat Mahmud","Sanzida Akter Tuli","Shakil Shahriar Efty","Sharmin Akter","Shobnom Ani","Taslima Akter","Tasniya Nahiyan Zulfiquar","Teethiya Datta"];
+const associate=["Al Nahian khan Majlish","Anika Tabassum","Atahar Rabby","Fougia Jahan Eva","Jaima Oasima Jui","Jasmin Sarker Bithy","Md Aminul Islam","Md Arafat Khan","Md Istiak Hossain","Md Nazmul Azim Beg","Md Taufique Hassan","Mst Shamima Khatun","Nafees Ahmed Nayeem","Rafeka Hossain","Rayhanus Salam","Rumana Hassan","Saikat Fakir","Somaya Sabreen Bhuiya","Tahrima Hassan","Tajin Amat Samiha"];
+const team=[["President","Tasniya Nahiyan Zulfiquar"],["Vice-President (Executive)","Md Ahsan Habib"],["Vice-President (Communication)","Shakil Shahriar Efty"],["Treasurer","Md. Akib Al-Zubayer"],["General Secretary","Chowdhury Arafat Hossain"],["Outreach Coordinator","Asif Mohammed Saad"],["Outreach Coordinator","Md Ashraful Bari"],["Outreach Coordinator","Omar Faruque"]];
+/* ------------------------------------------ */
+const $=i=>document.getElementById(i),li=a=>a.map(n=>`<li>${n}</li>`).join('');
+$('voting').innerHTML=li(voting);$('associate').innerHTML=li(associate);
+const ini=n=>{const p=n.replace(/^Md\.? /,'').split(' ');return p[0][0]+p[p.length-1][0]};
+$('team').innerHTML=team.map(([r,n],i)=>`<li${i?'':' class="lead"'}><span class="pic" aria-hidden="true">${ini(n)}</span><h3>${n}</h3><p>${r}</p></li>`).join('');
+
+/* menu follows the section on screen */
+const nav=$('nav'),menu=$('menu'),links=[...nav.querySelectorAll('a')],parts=links.map(a=>$(a.hash.slice(1)));
+const close=()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded',false)};
+const follow=()=>{const y=innerHeight*.35;let k=0;parts.forEach((x,i)=>{if(x.getBoundingClientRect().top<=y)k=i});if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)k=parts.length-1;links.forEach((a,i)=>i===k?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
+addEventListener('scroll',follow,{passive:true});addEventListener('resize',follow);follow();
+menu.addEventListener('click',()=>menu.setAttribute('aria-expanded',nav.classList.toggle('open')));nav.addEventListener('click',close);
+addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+/* a link to the member list opens it */
+const reveal=()=>{const d=location.hash==='#members'&&$('members').querySelector('details');if(d)d.open=true};addEventListener('hashchange',reveal);reveal();
+/* headings type themselves; screen readers always get the full text */
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+const HELLO=['Welcome\nto BSATU','BSATU-তে\nস্বাগতম'],wait=ms=>new Promise(ok=>setTimeout(ok,ms));
+const letters=x=>window.Intl&&Intl.Segmenter?[...new Intl.Segmenter('bn',{granularity:'grapheme'}).segment(x)].map(q=>q.segment):[...x];
+const type=async(el,x,ms)=>{const a=letters(x);for(let i=0;i<=a.length;i++){el.textContent=a.slice(0,i).join('');await wait(ms+Math.random()*ms*.5)}};
+/* type one text, hold, erase, type the next; waits while off screen */
+const cycle=async(h,texts)=>{const el=h.firstElementChild;let on=true;const size=()=>{const now=el.textContent,lang=el.lang;h.style.minHeight='';let m=0;for(const[x,l]of texts){el.textContent=x;el.lang=l;m=Math.max(m,h.offsetHeight)}el.textContent=now;el.lang=lang;h.style.minHeight=m+'px'};
+await document.fonts.ready;size();addEventListener('resize',size);new IntersectionObserver(e=>on=e[0].isIntersecting).observe(h);el.textContent='';el.classList.add('typing');
+for(let i=0;;i=(i+1)%texts.length){const[x,l]=texts[i];while(!on||document.hidden)await wait(150);el.lang=l;await type(el,x,l==='bn'?95:75);for(let k=0;k<44||!on||document.hidden;k++)await wait(100);const a=letters(x);for(let n=a.length;n>=0;n--){el.textContent=a.slice(0,n).join('');await wait(30)}await wait(350)}};
+cycle($('hello'),[[HELLO[0],'en'],[HELLO[1],'bn']]);
+cycle($('nextevent'),[['পিঠা উৎসব এবং নবীনবরণ অনুষ্ঠান','bn'],['Pitha Utsob & New Students Orientation','en']]);
+const once=new IntersectionObserver(es=>es.forEach(async e=>{if(!e.isIntersecting)return;const h=e.target;once.unobserve(h);const x=h.getAttribute('aria-label'),q=h.firstElementChild;q.style.visibility='';q.classList.add('typing');await type(q,x,55);await wait(200);q.classList.remove('typing');h.style.minHeight='';const n=h.nextElementSibling,z=n&&n.querySelector('[data-bn]');if(z){z.style.visibility='';z.classList.add('typing');await type(z,z.dataset.bn,80);await wait(900);z.classList.remove('typing')}}),{threshold:.6});
+Promise.all([document.fonts.load('800 40px "Anek Bangla"'),document.fonts.load('700 40px "Anek Bangla"'),document.fonts.load('500 26px "Anek Bangla"','আ')]).catch(()=>{}).then(()=>document.querySelectorAll('.big,.typed').forEach(h=>{const x=h.textContent;h.setAttribute('aria-label',x);h.innerHTML='<span aria-hidden="true"></span>';const q=h.firstElementChild;q.textContent=x;h.style.minHeight=h.offsetHeight+'px';q.style.visibility='hidden';const n=h.nextElementSibling;if(n&&n.matches('.bn')){const b=n.textContent;n.style.minHeight=n.offsetHeight+'px';n.innerHTML='<span class="sr"></span><span aria-hidden="true" data-bn></span>';n.firstChild.textContent=b;const z=n.lastChild;z.textContent=z.dataset.bn=b;z.style.visibility='hidden'}once.observe(h)}));
+}
+}
+</script>
+<script>
+/* Tiger scene: the tiger breathes and flicks an ear, fireflies drift and light the leaves */
+{
+const box=document.getElementById('scene'),img=document.getElementById('tiger'),glc=document.getElementById('gl'),fc=document.getElementById('fly');
+const IW=1306,IH=665,calm=matchMedia('(prefers-reduced-motion:reduce)').matches,R=Math.random;
+let ease=1,slow=0,w=0,h=0,dpr=1,sc=1,ox=0,oy=0,gl=null,U={},t=20,last=0,run=!calm,seen=true,raf=0;
+/* place the painting so the tiger sits right of the text, or in the middle on a phone */
+const fit=()=>{w=box.clientWidth;h=box.clientHeight;if(!w)return;const phone=innerWidth<=760;dpr=Math.min(devicePixelRatio||1,2)*ease;
+sc=Math.max(w/IW,h/IH)*(phone?2.6:2.12);
+ox=Math.min(-355*sc,Math.max(w-1090*sc,w*(phone?.5:.735)-822*sc));oy=Math.min(-180*sc,Math.max(h-520*sc,h*(phone?.54:.5)-350*sc));
+Object.assign(img.style,{width:735*sc+'px',height:340*sc+'px',left:ox+355*sc+'px',top:oy+180*sc+'px'});
+for(const c of[glc,fc]){c.width=Math.round(w*dpr);c.height=Math.round(h*dpr)}if(gl)gl.viewport(0,0,glc.width,glc.height)};
+/* fireflies, in painting coordinates */
+const COLS=innerWidth<=760?5:10,ROWS=innerWidth<=760?6:5,N=COLS*ROWS,flies=Array.from({length:N},(_,i)=>{const near=R(),cell=()=>[(i%COLS+R())/COLS,(Math.floor(i/COLS)+R())/ROWS];const[u,v]=cell();return{cell,u,v,a:R()*7,b:R()*7,c:.25+R()*.5,d:.2+R()*.4,rx:12+R()*30,ry:10+R()*22,life:R()*40,span:22+R()*22,drop:20+R()*50,per:4+R()*5,ph:R()*7,s:.7+near*near*.8,g:0,px:0,py:0}});
+/* fireflies near the pointer or finger light up */
+const touch={x:0,y:0,k:0,to:0},hero=box.closest('.hero');const feel=e=>{const b=box.getBoundingClientRect();touch.x=(e.clientX-b.left-ox)/sc;touch.y=(e.clientY-b.top-oy)/sc;touch.to=1;if(e.pointerType!=='mouse'){clearTimeout(touch.q);touch.q=setTimeout(()=>touch.to=0,1200)}};hero.addEventListener('pointermove',feel);hero.addEventListener('pointerdown',feel);hero.addEventListener('pointerleave',()=>touch.to=0);
+const flash=u=>u<.09?u/.09:u<.5?Math.pow(1-(u-.09)/.41,1.2):0;
+const step=dt=>{touch.k+=(touch.to-touch.k)*Math.min(1,dt*4);for(const f of flies){f.life+=dt;if(f.life>f.span){f.life=0;[f.u,f.v]=f.cell()}
+const k=f.life/f.span,edge=Math.min(1,k*6,(1-k)*6);
+/* rise out of the leaves, wander, then sink back down */
+const X=(f.u*w-ox)/sc,Y=((.08+f.v*.98)*h-oy)/sc;f.px=X+Math.sin(t*f.c+f.a)*f.rx+Math.sin(t*f.d*2.3+f.b)*f.rx*.35;f.py=Y-Math.sin(k*Math.PI)*f.drop+Math.cos(t*f.d+f.b)*f.ry+Math.sin(t*f.c*1.9)*5;
+/* leave clear space around the tiger */
+const vx=f.px-822,vy=f.py-340,vd=Math.hypot(vx,vy)||1,k2=Math.sqrt(vd*vd+118*118)/vd;f.px=822+vx*k2;f.py=340+vy*k2;
+const hx=f.px-touch.x,hy=f.py-touch.y;f.g=Math.max(.92*edge*flash(((t+f.ph)/f.per)%1),touch.k*edge*Math.exp(-(hx*hx+hy*hy)/9000))}};
+const dot=document.createElement('canvas');dot.width=dot.height=128;{const c=dot.getContext('2d'),g=c.createRadialGradient(64,64,0,64,64,64);g.addColorStop(0,'rgba(255,255,225,1)');g.addColorStop(.09,'rgba(250,255,165,.95)');g.addColorStop(.19,'rgba(225,245,95,.36)');g.addColorStop(.4,'rgba(170,215,60,.11)');g.addColorStop(1,'rgba(120,180,40,0)');c.fillStyle=g;c.fillRect(0,0,128,128)}
+const c2=fc.getContext('2d');
+const drawFlies=()=>{c2.setTransform(dpr,0,0,dpr,0,0);c2.clearRect(0,0,w,h);c2.globalCompositeOperation='lighter';
+for(const f of flies){const x=ox+f.px*sc,y=oy+f.py*sc,r=(13+20*f.g)*f.s*Math.min(1.5,Math.max(1,sc));c2.globalAlpha=.06+.94*f.g;c2.drawImage(dot,x-r,y-r,r*2,r*2)}c2.globalAlpha=1};
+const VS='attribute vec2 p;varying vec2 q;void main(){q=vec2(p.x*.5+.5,.5-p.y*.5);gl_Position=vec4(p,0.,1.);}';
+const FS=`precision highp float;varying vec2 q;uniform sampler2D tex,map,ears;uniform vec2 size,off;uniform float sc,t;uniform vec2 ear;uniform vec3 L[14];
+/* the ears picture holds three strips: ears, their outline, and the leaves behind them */
+vec3 strip(vec2 P,float n){vec2 u=clamp((P-vec2(737.917,250.))/vec2(167.917,80.),.004,.996);return texture2D(ears,vec2(u.x,(u.y+n)/3.)).rgb;}
+vec2 spin(vec2 P,vec2 o,float a){float c=cos(a),s=sin(a);vec2 v=P-o;return o+vec2(c*v.x-s*v.y,s*v.x+c*v.y);}
+void main(){vec2 P=(q*size-off)/sc;vec3 m=texture2D(map,P/vec2(1306.,665.)).rgb;
+/* slow breathing in the chest only */
+float br=sin(t*.8)*m.g*smoothstep(345.,425.,P.y);vec2 Q=P-vec2((P.x-822.)*.012,-.8)*br;
+vec3 c=texture2D(tex,(Q-vec2(355.,180.))/vec2(735.,340.)).rgb;
+float mv=max(ear.x,ear.y);
+if(mv>0.&&P.x>738.5&&P.x<905.&&P.y>250.5&&P.y<329.){bool L0=P.x<822.;float a=L0?ear.x:-ear.y;if(a!=0.){vec2 E=spin(P,L0?vec2(793.24,301.62):vec2(852.5,300.46),a);float k=strip(E,1.).r;vec3 behind=mix(c,strip(P,2.),strip(P,1.).g);c=mix(c,mix(behind,strip(E,0.),k),smoothstep(0.,.025,abs(a)));}}
+/* firefly light on the leaves */
+vec3 l=vec3(0.);for(int i=0;i<14;i++){vec2 v=P-L[i].xy;l+=L[i].z*exp(-dot(v,v)/620.)*vec3(1.2,1.15,.45);}
+l*=1.-.9*m.g;c+=c*l*.85+l*.008;
+gl_FragColor=vec4(c,1.);}`;
+/* breeze: every leaf and twig is its own stiff piece, tilting on its stem in one shared wind from the left */
+let leaf=null;
+const LV=`attribute vec2 a;attribute vec4 b;attribute vec3 k;uniform vec2 size,off;uniform float sc,t,twig;varying vec2 uv;varying vec2 at;varying float al,sh;
+void main(){vec2 d=b.zw-b.xy;float len=length(d);d/=len;
+/* one wind for the whole scene */
+float g=.5+.5*sin(b.x*.0052-t*.6+1.3*sin(t*.17+b.y*.003));g=g*g*(.6+.4*sin(t*.23+2.));
+float tall=mix(1.,.4,smoothstep(250.,665.,b.y))*mix(.7,1.,smoothstep(150.,260.,b.y));
+vec2 lean=vec2(1.,.1)*(g*4.3+.75*sin(t*.95-b.x*.004+b.y*.002))*tall*k.z;
+float push=-d.y*.9+.18,beat=sin(t*(2.1+k.x*1.3)+k.x*40.)*.6+sin(t*(3.4+k.x*1.9)+k.x*17.)*.25,th;
+if(twig>.5)th=k.z*(g*(.066+.032*beat)+.011*beat);else th=(len>42.?.6:1.)*(g*(.098*push+.062*beat)+.018*beat);
+float u=clamp(dot(a-b.xy,d)/len,0.,1.1);th*=.45+.55*u;float c=cos(th),s=sin(th);vec2 v=a-b.xy;vec2 P=b.xy+lean+vec2(c*v.x-s*v.y,s*v.x+c*v.y);
+uv=(a-vec2(355.,180.))/vec2(735.,340.);at=P;al=k.y;sh=1.+th*1.6;vec2 q=(P*sc+off)/size;gl_Position=vec4(q.x*2.-1.,1.-q.y*2.,0.,1.);}`;
+const LF=`precision highp float;varying vec2 uv,at;varying float al,sh;uniform sampler2D tex;uniform vec3 L[14];void main(){vec3 c=texture2D(tex,uv).rgb*sh;vec3 l=vec3(0.);for(int i=0;i<14;i++){vec2 v=at-L[i].xy;l+=L[i].z*exp(-dot(v,v)/620.)*vec3(1.2,1.15,.45);}c+=c*l*.85+l*.008;gl_FragColor=vec4(c,al);}`;
+const growLeaves=async(g,make)=>{const get=u=>fetch(u).then(r=>r.json()),[list,twigs,im]=await Promise.all([get('leaves.json'),get('twigs.json'),load('tiger-behind.webp')]),V=[],back=[],front=[];
+/* twigs, grass, palms and far trees: a solid piece with a soft edge that overlaps its neighbours */
+twigs.forEach(([[px,py,hh,am],q,idx],n)=>{const o=V.length/9,N=q.length/2,X=i=>q[2*((i+N)%N)]/10,Y=i=>q[2*((i+N)%N)+1]/10,rnd=(n*.6180339)%1,put=(x,y,al)=>V.push(x,y,px/10,py/10,px/10,(py-Math.max(150,hh))/10,rnd,al,am/100);
+for(const[e,al]of[[.9,1],[3.4,0]])for(let i=0;i<N;i++){const a=X(i)-X(i-1),b=Y(i)-Y(i-1),c=X(i+1)-X(i),d=Y(i+1)-Y(i),l1=Math.hypot(a,b)||1,l2=Math.hypot(c,d)||1;let nx=b/l1+d/l2,ny=-(a/l1+c/l2);const l=Math.hypot(nx,ny)||1;put(X(i)+nx/l*e,Y(i)+ny/l*e,al)}
+for(const i of idx)back.push(o+i);for(let i=0;i<N;i++){const j=(i+1)%N;back.push(o+i,o+i+N,o+j,o+j,o+i+N,o+j+N)}});
+list.forEach(([b,q],n)=>{const N=q.length/2;let cx=0,cy=0;for(let i=0;i<N;i++){cx+=q[2*i]/N;cy+=q[2*i+1]/N}const rnd=(n*.6180339)%1;
+/* one leaf: centre, solid inner ring, feathered outer ring */
+const o=V.length/9,put=(x,y,a)=>V.push(x,y,b[0],b[1],b[2],b[3],rnd,a,b[4]);put(cx,cy,1);for(const[e,a]of[[-.35,1],[.3,0]])for(let i=0;i<N;i++){const x=q[2*i]-cx,y=q[2*i+1]-cy,l=Math.hypot(x,y)||1;put(cx+x*(1+e/l),cy+y*(1+e/l),a)}
+for(let i=0;i<N;i++){const j=(i+1)%N,A=o+1+i,B=o+1+j;front.push(o,A,B,A,A+N,B,B,A+N,B+N)}});
+const pr=make(LV,LF),u={};g.useProgram(pr);for(const k of['size','off','sc','t','twig','tex','L'])u[k]=g.getUniformLocation(pr,k);
+const vb=g.createBuffer(),ib=g.createBuffer();g.bindBuffer(g.ARRAY_BUFFER,vb);g.bufferData(g.ARRAY_BUFFER,new Float32Array(V),g.STATIC_DRAW);g.bindBuffer(g.ELEMENT_ARRAY_BUFFER,ib);g.bufferData(g.ELEMENT_ARRAY_BUFFER,new Uint16Array([...back,...front]),g.STATIC_DRAW);
+g.activeTexture(g.TEXTURE3);g.bindTexture(g.TEXTURE_2D,g.createTexture());g.texImage2D(g.TEXTURE_2D,0,g.RGB,g.RGB,g.UNSIGNED_BYTE,im);for(const[k,v]of[[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE],[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR]])g.texParameteri(g.TEXTURE_2D,k,v);if(self.WebGL2RenderingContext&&g instanceof WebGL2RenderingContext){g.generateMipmap(g.TEXTURE_2D);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,g.LINEAR_MIPMAP_LINEAR)};
+if(V.length/9>65535)throw Error('too many leaves');leaf={pr,u,vb,n0:back.length,n1:front.length,at:['a','b','k'].map(k=>g.getAttribLocation(pr,k))}};
+const drawLeaves=A=>{const g=gl,{pr,u,vb,n0,n1,at}=leaf;g.useProgram(pr);g.bindBuffer(g.ARRAY_BUFFER,vb);[[2,0],[4,8],[3,24]].forEach(([n,o],i)=>{g.enableVertexAttribArray(at[i]);g.vertexAttribPointer(at[i],n,g.FLOAT,false,36,o)});
+g.uniform2f(u.size,w,h);g.uniform2f(u.off,ox,oy);g.uniform1f(u.sc,sc);g.uniform1f(u.t,t);g.uniform3fv(u.L,A);g.enable(g.BLEND);g.blendFunc(g.SRC_ALPHA,g.ONE_MINUS_SRC_ALPHA);
+g.uniform1i(u.tex,3);g.uniform1f(u.twig,1);g.drawElements(g.TRIANGLES,n0,g.UNSIGNED_SHORT,0);g.uniform1i(u.tex,0);g.uniform1f(u.twig,0);g.drawElements(g.TRIANGLES,n1,g.UNSIGNED_SHORT,n0*2);g.disable(g.BLEND);for(const x of at)g.disableVertexAttribArray(x)};
+const drawGL=()=>{if(!gl)return;const top=[...flies].sort((a,b)=>b.g*b.s-a.g*a.s).slice(0,14),A=new Float32Array(42);top.forEach((f,i)=>{A[i*3]=f.px;A[i*3+1]=f.py;A[i*3+2]=f.g*Math.min(1,f.s)});
+gl.useProgram(U.pr);gl.bindBuffer(gl.ARRAY_BUFFER,U.vb);gl.enableVertexAttribArray(U.p);gl.vertexAttribPointer(U.p,2,gl.FLOAT,false,0,0);gl.uniform2f(U.size,w,h);gl.uniform2f(U.off,ox,oy);gl.uniform1f(U.sc,sc);gl.uniform1f(U.t,t);gl.uniform2f(U.ear,ear[0],ear[1]);gl.uniform3fv(U.L,A);gl.uniform1i(U.tex,leaf&&!calm?3:0);gl.drawArrays(gl.TRIANGLES,0,3);if(leaf&&!calm)drawLeaves(A)};
+/* every few seconds one ear, picked at random, flicks once and settles */
+const ear=[0,0];let side=R()<.5?0:1,when=t+2.5,beats=1;
+const twitch=()=>{const u=t-when;ear[0]=ear[1]=0;if(u<0)return;const len=beats*.34+.5;if(u>len){side=R()<.5?0:1;when=t+2.5+R()*6;return}
+const a=u<beats*.34?Math.sin(u/.34*Math.PI)**2:0;ear[side]=a*.21};
+const draw=()=>{if(w){twitch();drawGL();drawFlies()}};
+const loop=n=>{raf=0;const gap=n-last,dt=Math.min(.05,gap/1000||0);last=n;t+=dt;step(dt);if(gap<400){slow=slow*.96+(gap>30?1:0)*.04;if(slow>.75&&ease>.5){ease*=.8;slow=0;fit()}}draw();go()};
+const go=()=>{if(run&&seen&&!document.hidden&&!raf)raf=requestAnimationFrame(loop)};
+const load=async u=>createImageBitmap(await(await fetch(u)).blob());
+/* if WebGL is missing, the painting stays still and the fireflies keep moving */
+const start=async()=>{try{const[a,b,z]=await Promise.all([load(img.currentSrc||img.src),load('tiger-map.jpg'),load('tiger-ears.webp')]);const o={alpha:false,antialias:false},g=glc.getContext('webgl2',o)||glc.getContext('webgl',o);if(!g)return;
+const make=(v,f)=>{const pr=g.createProgram();for(const[k,s]of[[g.VERTEX_SHADER,v],[g.FRAGMENT_SHADER,f]]){const o=g.createShader(k);g.shaderSource(o,s);g.compileShader(o);if(!g.getShaderParameter(o,g.COMPILE_STATUS))throw Error(g.getShaderInfoLog(o));g.attachShader(pr,o)}g.linkProgram(pr);return pr},pr=make(VS,FS);g.useProgram(pr);U.pr=pr;U.vb=g.createBuffer();
+g.bindBuffer(g.ARRAY_BUFFER,U.vb);g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);const p=U.p=g.getAttribLocation(pr,'p');g.enableVertexAttribArray(p);g.vertexAttribPointer(p,2,g.FLOAT,false,0,0);
+[a,b,z].forEach((im,i)=>{g.activeTexture(g.TEXTURE0+i);g.bindTexture(g.TEXTURE_2D,g.createTexture());g.texImage2D(g.TEXTURE_2D,0,g.RGB,g.RGB,g.UNSIGNED_BYTE,im);for(const[k,v]of[[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE],[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR]])g.texParameteri(g.TEXTURE_2D,k,v);if(self.WebGL2RenderingContext&&g instanceof WebGL2RenderingContext){g.generateMipmap(g.TEXTURE_2D);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,g.LINEAR_MIPMAP_LINEAR)}});
+for(const k of['tex','map','size','off','sc','t','ears','ear','L'])U[k]=g.getUniformLocation(pr,k);g.uniform1i(U.tex,0);g.uniform1i(U.map,1);g.uniform1i(U.ears,2);gl=g;g.viewport(0,0,glc.width,glc.height);draw();if(!calm)growLeaves(g,make).then(draw).catch(e=>{leaf=null;console.warn('Tiger scene shows without the breeze:',e.message)})}catch(e){console.warn('Tiger scene shows without leaf motion:',e.message);gl=null;glc.style.display='none'}};
+glc.addEventListener('webglcontextlost',()=>{gl=null;glc.style.display='none'});
+new ResizeObserver(()=>{fit();draw()}).observe(box);
+new IntersectionObserver(e=>{seen=e[0].isIntersecting;go()}).observe(box);document.addEventListener('visibilitychange',go);
+fit();step(0);draw();go();img.complete?start():img.addEventListener('load',start,{once:true});
+}
+</script>
+<script>
+/* New Orleans painting: river shimmers, cars cross the bridge, the Superdome changes colour, the streetcar rolls by */
+{
+const box=document.getElementById('city'),img=box.querySelector('img'),[glc,fc]=box.querySelectorAll('canvas'),c2=fc.getContext('2d');
+const ROAD=[[[-258.57,564.16,3.93],[-165.05,569.87,3.75],[-79.65,575.1,3.59],[-1.37,579.88,3.44],[70.66,584.28,3.3],[137.14,588.35,3.18],[198.7,592.11,3.06],[255.87,595.61,2.95],[309.1,598.86,2.85],[358.78,601.9,2.75],[405.25,604.74,2.66],[448.82,607.4,2.58],[489.75,609.9,2.5],[528.28,612.26,2.43],[564.6,614.48,2.36],[598.91,616.58,2.29],[631.36,618.56,2.23],[662.1,620.44,2.17],[691.27,622.22,2.12],[718.98,623.92,2.07],[745.34,625.53,2.01],[770.45,627.06,1.97],[794.38,628.53,1.92],[817.23,629.92,1.88],[839.07,631.26,1.84],[859.95,632.53,1.8],[879.95,633.76,1.76],[899.11,634.93,1.72],[917.49,636.05,1.69],[935.14,637.13,1.65],[952.09,638.17,1.62],[968.4,639.16,1.59],[984.08,640.12,1.56]],[[-256.64,548.33,4.43],[-152.04,555.53,4.2],[-57.57,562.04,4.0],[28.18,567.95,3.81],[106.36,573.33,3.65],[177.93,578.26,3.49],[243.7,582.79,3.35],[304.34,586.97,3.22],[360.44,590.83,3.1],[412.48,594.42,2.99],[460.89,597.75,2.88],[506.03,600.86,2.79],[548.23,603.77,2.69],[587.76,606.49,2.61],[624.88,609.05,2.53],[659.79,611.45,2.45],[692.68,613.72,2.38],[723.73,615.86,2.32],[753.09,617.88,2.25],[780.88,619.8,2.19],[807.24,621.61,2.14],[832.27,623.34,2.08],[856.07,624.98,2.03],[878.73,626.54,1.98],[900.32,628.02,1.94],[920.93,629.44,1.89],[940.61,630.8,1.85],[959.43,632.1,1.81],[977.44,633.34,1.77],[994.7,634.53,1.73],[1011.25,635.67,1.7],[1027.13,636.76,1.66],[1042.39,637.81,1.63],[1057.05,638.82,1.6]]],BULBS=[[-12,376,3.5],[43,364,3.4],[96,352,3.3],[145,339,3.2],[192,347,3.1],[236,390,3.0],[277,424,2.9],[317,452,2.9],[354,475,2.8],[390,495,2.7],[424,511,2.7],[456,524,2.6],[487,534,2.5],[516,540,2.5],[545,545,2.4],[572,546,2.4],[598,546,2.3],[622,543,2.3],[646,538,2.2],[669,531,2.2],[691,522,2.1],[712,512,2.1],[732,500,2.1],[752,485,2.0],[771,462,2.0],[789,480,1.9],[806,499,1.9],[823,516,1.9],[840,532,1.9],[856,547,1.8],[871,560,1.8],[886,572,1.8],[900,584,1.7],[914,594,1.7],[928,603,1.7],[941,611,1.7],[954,618,1.6],[966,623,1.6],[978,627,1.6],[-26,381,4.0],[37,369,3.8],[96,357,3.7],[152,345,3.6],[204,332,3.5],[252,320,3.4],[298,329,3.3],[342,375,3.2],[382,410,3.1],[421,440,3.0],[457,465,2.9],[492,486,2.8],[525,503,2.8],[556,516,2.7],[586,527,2.6],[614,534,2.6],[642,539,2.5],[667,541,2.5],[692,540,2.4],[716,537,2.4],[739,532,2.3],[760,525,2.3],[781,516,2.2],[801,506,2.2],[821,493,2.1],[839,478,2.1],[857,455,2.0],[874,474,2.0],[891,493,2.0],[907,510,1.9],[922,527,1.9],[937,542,1.9],[952,556,1.8],[966,569,1.8],[979,581,1.8],[992,591,1.8],[1005,600,1.7],[1017,609,1.7],[1029,616,1.7],[1041,621,1.7],[1052,626,1.6]],R=Math.random;
+let w=0,h=0,dpr=1,sc=1,ox=0,oy=0,gl=null,U={},t=6,last=0,seen=false,raf=0,up=false;const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const tram=new Image();tram.src='streetcar.webp';
+const fit=()=>{w=box.clientWidth;h=box.clientHeight;dpr=Math.min(devicePixelRatio||1,2);sc=Math.max(w/2000,h/1250);ox=(w-2000*sc)/2;oy=(h-1250*sc)/2;for(const c of[glc,fc]){c.width=Math.round(w*dpr);c.height=Math.round(h*dpr)}if(gl)gl.viewport(0,0,glc.width,glc.height)};
+const cars=Array.from({length:22},(_,i)=>({r:i%2,p:R(),v:.022+R()*.016}));
+const on=(r,p)=>{const a=ROAD[r],k=p*(a.length-1),i=Math.min(a.length-2,k|0),f=k-i;return a[i].map((v,j)=>v+(a[i+1][j]-v)*f)};
+const glow=(x,y,r,c,a)=>{const g=c2.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,`rgba(${c},${a})`);g.addColorStop(.3,`rgba(${c},${a*.35})`);g.addColorStop(1,`rgba(${c},0)`);c2.fillStyle=g;c2.beginPath();c2.arc(x,y,r,0,7);c2.fill()};
+const ease=x=>x*x*(3-2*x);
+const STARS=Array.from({length:70},()=>({x:R()*2000,y:R()**1.6*330+14,s:1.1+R()*1.9,p:R()*7,v:.6+R()*1.6}));
+const FLOCK=[[0,0,1],[250,-70,.9],[470,20,.94],[720,-50,.82]];
+const birds=new Image(),SHIPS=[{f:'ship',w:760,dir:1,lamps:[[.136,.21],[.921,.35],[.1,.24]]},{f:'ship-container',w:800,dir:-1,lamps:[[.151,.06],[.925,.42]]},{f:'ship-towboat',w:720,dir:1,lamps:[[.176,.2],[.943,.82]]}].map(q=>{q.im=new Image();q.im.src=q.f+'.webp';return q}),sign=new Image();sign.src='sign.webp';sign.onload=()=>draw();birds.src='pelican.webp';
+const draw2=()=>{c2.setTransform(dpr*sc,0,0,dpr*sc,dpr*ox,dpr*oy);c2.clearRect(-ox/sc,-oy/sc,w/sc,h/sc);
+/* event night: coloured spotlights sweep the sky, then rest */
+{const q=t%34,k=q<24?Math.min(1,q/2.5,(24-q)/2.5):0;if(k>0){c2.save();c2.globalCompositeOperation='lighter';[['165,95,255',-1],['80,225,140',-.6],['255,205,95',-.2],['165,95,255',.2],['80,225,140',.6],['255,205,95',1]].forEach(([c,d],i)=>{const x=1278+d*165,y=560-34*(1-d*d),a=d*.42+Math.sin(t*.42+i*1.9)*.24,L=760,b=.05,g=c2.createLinearGradient(x,y,x+Math.sin(a)*L,y-Math.cos(a)*L);g.addColorStop(0,`rgba(${c},${.62*k})`);g.addColorStop(.35,`rgba(${c},${.26*k})`);g.addColorStop(1,`rgba(${c},0)`);
+for(const[u,o]of[[1,.55],[.45,.7]]){c2.globalAlpha=o;c2.fillStyle=g;c2.beginPath();c2.moveTo(x-3,y);c2.lineTo(x+Math.sin(a-b*u)*L,y-Math.cos(a-b*u)*L);c2.lineTo(x+Math.sin(a+b*u)*L,y-Math.cos(a+b*u)*L);c2.lineTo(x+3,y);c2.fill()}c2.globalAlpha=1;glow(x,y,26,c,.8*k)});c2.restore()}}
+for(const s of STARS){c2.globalAlpha=(1-s.y/420)*(.35+.5*(.5+.5*Math.sin(t*s.v+s.p)));c2.fillStyle='#fff6dc';c2.beginPath();c2.arc(s.x,s.y,s.s,0,7);c2.fill()}c2.globalAlpha=1;
+/* a plane climbing out, lights blinking */
+{const p=(t%46)/34;if(p<1){const x=2060-2180*p,y=250-120*p,f=(c,...q)=>{c2.fillStyle=c;c2.beginPath();q.forEach(([a,b],i)=>i?c2.lineTo(a,b):c2.moveTo(a,b));c2.closePath();c2.fill()};c2.save();c2.translate(x,y);c2.rotate(.055);c2.scale(1.3,1.3);
+/* far wing and far tailplane sit behind the body, near ones in front */
+f('#7f938c',[-7,-3],[8,-19],[14,-19.5],[7,-3]);f('#6f837c',[1,-11],[-4,-12.5],[-5,-10],[1,-8.5]);f('#7f938c',[24,-3.5],[32,-9],[36,-9],[31,-3]);
+c2.fillStyle='#dfe6df';c2.beginPath();c2.moveTo(-32,1);c2.quadraticCurveTo(-29,-4.6,-18,-4.8);c2.lineTo(22,-4);c2.lineTo(35,-2.4);c2.quadraticCurveTo(24,3.6,8,3.8);c2.lineTo(-22,3.8);c2.quadraticCurveTo(-31,3.6,-32,1);c2.fill();
+f('#c9d3cc',[20,-4],[31,-16],[36,-16],[33,-2.6]);f('#0f6a4a',[26.5,-11],[31,-16],[36,-16],[35,-11]);
+c2.fillStyle='rgba(255,226,160,.95)';for(let i=0;i<13;i++)c2.fillRect(-20+i*3,-2.2,1.5,1.5);f('#33504a',[-29,-2],[-25,-3.6],[-23,-3.4],[-25,-1.6]);
+f('#a9bab2',[-9,1.5],[9,20],[16,20.5],[7,1.5]);f('#8fa299',[-5,9],[-6,12.4],[3,13],[4,9.6]);f('#a9bab2',[22,-1],[33,6],[37.5,6],[31,-1.4]);c2.restore();const b=t%1.4;glow(x-29,y-1,15,'255,244,214',.8);if(b<.12||b>.24&&b<.34)glow(x+17,y+27,30,'255,255,255',.95);if(b>.7&&b<.95)glow(x,y+5,24,'255,60,50',.9)}}
+for(const c of cars){const[x,y,s]=on(c.r,c.p),near=c.r===0;for(const d of[-1,1]){glow(x+d*.9*s,y-1.1*s,2.6*s+3,near?'255,70,45':'255,240,200',.95)}}
+if(sign.complete)c2.drawImage(sign,1030,540,500,170);
+BULBS.forEach(([x,y,s],i)=>glow(x,y,5*s+6,'255,232,170',.28+.22*Math.sin(t*1.3+i*2.1)));
+/* river traffic: tanker, container ship, then a towboat with barges; each drifts by slowly with a quiet gap after it */
+{const T=t+42,n=Math.floor(T/150),p=(T%150)/136,S=SHIPS[n%3],im=S.im;if(p<1&&im.complete&&im.width){const sw=S.w,sh=sw*im.height/im.width,y=S.dir>0?812:786,k=S.dir>0?1:.9,X=S.dir>0?-sw-40+(2080+sw)*p:2040+sw*k-(2080+sw)*p;
+c2.save();c2.translate(X,y);c2.scale(S.dir*k,k);c2.save();c2.globalAlpha=.4;for(let i=0;i<18;i++){const f=i/18,o=Math.sin(t*1.6+i*1.15)*(1.6+i*.5);c2.drawImage(im,0,im.height*(1-f-1/18),im.width,im.height/18+1,o,f*sh*.62,sw,sh*.62/18+1)}c2.restore();
+c2.drawImage(im,0,-sh+5,sw,sh);c2.fillStyle='rgba(240,232,205,.42)';for(let i=0;i<12;i++)c2.fillRect(sw*.06+i*sw*.074+Math.sin(t*1.4+i)*5,1+Math.sin(t*2+i*2),sw*.04,1.8);
+c2.strokeStyle='rgba(235,228,205,.24)';c2.lineWidth=2.2;c2.beginPath();c2.moveTo(sw*.95,2);c2.quadraticCurveTo(sw*.84,14,sw*.6,21);c2.moveTo(sw*.05,4);c2.quadraticCurveTo(-sw*.1,11,-sw*.3,9);c2.stroke();
+S.lamps.forEach(([a,b],i)=>glow(a*sw,-sh+5+b*sh,i===2?9:15,i===2?'90,255,150':'255,245,215',.85));c2.restore()}}
+/* white pelicans: a few slow beats, then a glide */
+{const p=((t+20)%44)/32;if(p<1&&birds.complete){const x0=2150-3150*p,y0=470+Math.sin(p*8)*22;FLOCK.forEach(([dx,dy,k],i)=>{const q=(t*.92+i*1.37)%6,f=q<4.2?Math.floor(q/1.4*20)%20:1,z=230*k;c2.drawImage(birds,f%5*480,(f/5|0)*400,480,400,x0+dx,y0+dy+Math.sin(t*1.1+i*2)*5,z,z*250/300)})}}
+/* streetcar: roll in, stop, roll out */
+const v=t%30,x=v<9?2060-1390*(1-(1-v/9)**2):v<14?670:v<24?670-1500*((v-14)/10)**2:-900;
+if(tram.complete&&x>-800){const bob=(v<9||v>14)?Math.sin(t*9)*1.1:0;c2.drawImage(tram,x,948+bob,660,264);glow(x+38,1134+bob,120,'255,240,190',.75);const g=c2.createLinearGradient(0,1200,0,1250);g.addColorStop(0,'rgba(255,190,100,.28)');g.addColorStop(1,'rgba(255,190,100,0)');c2.fillStyle=g;c2.fillRect(x+60,1200,540,50)}};
+const VS='attribute vec2 p;varying vec2 q;void main(){q=vec2(p.x*.5+.5,.5-p.y*.5);gl_Position=vec4(p,0.,1.);}';
+const FS=`precision highp float;varying vec2 q;uniform sampler2D tex,map;uniform vec2 size,off;uniform float sc,t;const vec2 S=vec2(2000.,1250.);
+void main(){vec2 P=(q*size-off)/sc;float wt=texture2D(map,P/S).r,d=max(P.y-724.,0.),z=1800./(d+26.);
+vec2 k=vec2(sin(P.x*.012*z*.2+z*3.1+t*1.1)+.6*sin(P.x*.031-z*5.3+t*1.7),sin(z*7.+t*1.5+P.x*.007)+.5*sin(P.x*.02+z*11.-t*1.2))*wt*(1.2+d*.016);
+vec3 c=texture2D(tex,(P+k*vec2(1.,.55))/S).rgb;
+float dome=texture2D(map,P/S).g+wt*texture2D(map,vec2(P.x+k.x*3.,1448.-P.y)/S).g*.8;
+float u=mod(t,36.)/12.;float lu=dot(c,vec3(.35,.5,.15));vec3 gold=c,pur=lu*vec3(.95,.55,1.75),grn=lu*vec3(.38,1.14,.62),a=u<1.?gold:u<2.?pur:grn,b=u<1.?pur:u<2.?grn:gold;
+c=mix(c,mix(a,b,smoothstep(.62,1.,fract(u))),clamp(dome,0.,1.));
+float sp=pow(max(0.,sin(P.x*.05+z*13.+t*2.1)*sin(P.x*.023-z*8.+t*1.3)),9.);c+=vec3(1.,.82,.55)*sp*wt*.22;
+gl_FragColor=vec4(c,1.);}`;
+const draw=()=>{if(!w)return;if(gl){gl.uniform2f(U.size,w,h);gl.uniform2f(U.off,ox,oy);gl.uniform1f(U.sc,sc);gl.uniform1f(U.t,t);gl.drawArrays(gl.TRIANGLES,0,3)}draw2()};
+const loop=n=>{raf=0;const dt=Math.min(.05,(n-last)/1000||0);last=n;t+=dt;for(const c of cars){c.p+=(c.r===0?1:-1)*c.v*dt;if(c.p>1)c.p=0;if(c.p<0)c.p=1}draw();go()};
+const go=()=>{if(seen&&!document.hidden&&!raf)raf=requestAnimationFrame(loop)};
+const load=async u=>createImageBitmap(await(await fetch(u)).blob());
+const start=async()=>{if(up)return;up=true;try{const[a,b]=await Promise.all([load('neworleans.webp'),load('neworleans-map.jpg')]),g=glc.getContext('webgl2',{alpha:false,antialias:false})||glc.getContext('webgl',{alpha:false,antialias:false});if(!g)return;const pr=g.createProgram();
+for(const[k,s]of[[g.VERTEX_SHADER,VS],[g.FRAGMENT_SHADER,FS]]){const o=g.createShader(k);g.shaderSource(o,s);g.compileShader(o);if(!g.getShaderParameter(o,g.COMPILE_STATUS))throw Error(g.getShaderInfoLog(o));g.attachShader(pr,o)}g.linkProgram(pr);g.useProgram(pr);
+g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);const p=g.getAttribLocation(pr,'p');g.enableVertexAttribArray(p);g.vertexAttribPointer(p,2,g.FLOAT,false,0,0);
+[a,b].forEach((im,i)=>{g.activeTexture(g.TEXTURE0+i);g.bindTexture(g.TEXTURE_2D,g.createTexture());g.texImage2D(g.TEXTURE_2D,0,g.RGB,g.RGB,g.UNSIGNED_BYTE,im);for(const[k,v]of[[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE],[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR]])g.texParameteri(g.TEXTURE_2D,k,v);if(self.WebGL2RenderingContext&&g instanceof WebGL2RenderingContext){g.generateMipmap(g.TEXTURE_2D);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,g.LINEAR_MIPMAP_LINEAR)}});
+for(const k of['tex','map','size','off','sc','t'])U[k]=g.getUniformLocation(pr,k);g.uniform1i(U.tex,0);g.uniform1i(U.map,1);gl=g;g.viewport(0,0,glc.width,glc.height);draw()}catch(e){console.warn('New Orleans painting shows without river motion:',e.message);gl=null;glc.style.display='none'}};
+glc.addEventListener('webglcontextlost',()=>{gl=null;glc.style.display='none'});tram.onload=()=>draw();
+new ResizeObserver(()=>{fit();draw()}).observe(box);
+new IntersectionObserver(e=>{seen=e[0].isIntersecting;if(seen)start();if(!calm)go()},{rootMargin:'200px'}).observe(box);document.addEventListener('visibilitychange',()=>calm||go());fit();if(calm)t=11;draw();
+}
+</script>
+</body>
+</html>
